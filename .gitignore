@@ -1,0 +1,35 @@
+# Visual Studio
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+
+[Bb]in/
+[Oo]bj/
+
+# Test results
+
+TestResults/
+
+# NuGet
+
+*.nupkg
+*.snupkg
+packages/
+
+# Rider
+
+.idea/
+
+# Avalonia generated files
+
+**/Generated/
+
+# OS files
+
+.DS_Store
+Thumbs.db
